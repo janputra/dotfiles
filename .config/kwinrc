@@ -3,8 +3,6 @@ Id_1=8f0fb511-0e2d-4538-8488-4d85df876ae9
 Id_2=30125bef-0761-45d2-b8fa-e0403060f9f8
 Id_3=5a856985-41b9-4b82-8d28-16d25a3ca12e
 Id_4=dcbc8f1e-cf6a-4939-9e61-2a4a5bcaba6d
-Name_3=undefined
-Name_4=undefined
 Number=4
 Rows=1
 
@@ -115,6 +113,7 @@ padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][30125bef-0761-45d2-b8fa-e0403060f9f8][]
+padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][30125bef-0761-45d2-b8fa-e0403060f9f8][31d69364-dc1e-45e8-9a5a-eb3bf1f9cb46]
@@ -167,6 +166,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][5a856985-41b9-4b82-8d28-16d25a3ca12e][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][5a856985-41b9-4b82-8d28-16d25a3ca12e][431390fc-50f3-4d43-9f6e-33da1aaa7d9f]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
@@ -208,6 +211,7 @@ padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][8f0fb511-0e2d-4538-8488-4d85df876ae9][]
+padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][8f0fb511-0e2d-4538-8488-4d85df876ae9][31d69364-dc1e-45e8-9a5a-eb3bf1f9cb46]
@@ -341,6 +345,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 [Tiling][d6cd7cd1-b9fc-4781-832d-07a3201e3a64][82237630-50bf-48c3-b43a-c99736086b23]
 tiles={"layoutDirection":"horizontal","tiles":[{"width":1}]}
 
+[Tiling][dcbc8f1e-cf6a-4939-9e61-2a4a5bcaba6d][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][dcbc8f1e-cf6a-4939-9e61-2a4a5bcaba6d][431390fc-50f3-4d43-9f6e-33da1aaa7d9f]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
@@ -354,6 +362,9 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 
 [Tiling][fe3f70ca-b77e-4d0b-93db-283e8cafb2af][31d69364-dc1e-45e8-9a5a-eb3bf1f9cb46]
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Wayland]
+InputMethod[$e]=/usr/share/applications/org.fcitx.Fcitx5.desktop
 
 [Windows]
 PerOutputVirtualDesktops=true

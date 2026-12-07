@@ -1,3 +1,7 @@
+[PlasmaTransientsConfig]
+popupHeight=519
+popupWidth=667
+
 [PlasmaViews][Panel 231]
 floating=1
 panelLengthMode=1
@@ -16,6 +20,26 @@ panelVisibility=0
 shell=org.kde.plasma.desktop
 
 [PlasmaViews][Panel 306][Defaults]
+thickness=32
+
+[PlasmaViews][Panel 333]
+floating=1
+panelLengthMode=1
+panelVisibility=2
+shell=org.kde.plasma.desktop
+
+[PlasmaViews][Panel 333][Defaults]
+thickness=48
+
+[PlasmaViews][Panel 337]
+floating=1
+floatingApplets=1
+panelLengthMode=0
+panelOpacity=0
+panelVisibility=0
+shell=org.kde.plasma.desktop
+
+[PlasmaViews][Panel 337][Defaults]
 thickness=32
 
 [PlasmaViews][Panel 65]
