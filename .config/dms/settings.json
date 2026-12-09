@@ -55,13 +55,13 @@
         {
           "id": "workspaceSwitcher",
           "enabled": true,
-          "showWorkspaceIndex": true
+          "showWorkspaceIndex": true,
+          "showWorkspaceApps": true,
+          "maxWorkspaceIcons": 6,
+          "workspaceIndicatorStyle": "pills",
+          "workspaceAppIconSizeOffset": 5
         },
-        "focusedWindow",
-        {
-          "id": "appsDock",
-          "enabled": true
-        }
+        "focusedWindow"
       ],
       "centerWidgets": [
         "music",
@@ -89,7 +89,7 @@
         }
       ],
       "spacing": 4,
-      "innerPadding": -4,
+      "innerPadding": -2,
       "barInsetPadding": 4,
       "barLengthPadding": 0,
       "bottomGap": 0,
@@ -100,7 +100,7 @@
       "noBackground": false,
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
-      "widgetPadding": 5,
+      "widgetPadding": 7,
       "batteryColorMode": "theme",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
@@ -140,7 +140,7 @@
       "island": false,
       "islandSatellitePosition": "edges",
       "islandSatellitesEnabled": true,
-      "islandSatelliteGap": 6,
+      "islandSatelliteGap": 8,
       "islandSatelliteBackground": false,
       "islandBatteryStyle": "solid",
       "islandHomeCompactTight": true,
@@ -243,7 +243,7 @@
         }
       ],
       "spacing": 4,
-      "innerPadding": -4,
+      "innerPadding": -2,
       "barInsetPadding": 4,
       "barLengthPadding": 0,
       "bottomGap": 0,
@@ -254,7 +254,7 @@
       "noBackground": false,
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
-      "widgetPadding": 5,
+      "widgetPadding": 7,
       "batteryColorMode": "theme",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
@@ -294,7 +294,7 @@
       "island": false,
       "islandSatellitePosition": "edges",
       "islandSatellitesEnabled": true,
-      "islandSatelliteGap": 6,
+      "islandSatelliteGap": 8,
       "islandSatelliteBackground": false,
       "islandBatteryStyle": "solid",
       "islandHomeCompactTight": true,
@@ -364,7 +364,7 @@
     {
       "id": "dock",
       "name": "Dock",
-      "enabled": true,
+      "enabled": false,
       "screenPreferences": [
         "all"
       ],
@@ -375,8 +375,8 @@
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
-      "spacing": 4,
-      "itemSpacing": 4,
+      "spacing": 6,
+      "itemSpacing": 6,
       "margin": 0,
       "bottomGap": 0,
       "transparency": 1,
@@ -437,7 +437,8 @@
   ],
   "notificationAnimationDuration": 400,
   "dmsWindowsFloatingSeeded": [
-    "hyprland"
+    "hyprland",
+    "niri"
   ],
   "matugenTemplateKitty": true,
   "hyprlandTilingLayout": "scrolling",
@@ -455,5 +456,6 @@
   "matugenTemplateGhostty": true,
   "notificationPopupPosition": 0,
   "interfaceStyle": "expressive",
-  "density": "dense"
+  "density": "compact",
+  "radiusMode": "scale"
 }
