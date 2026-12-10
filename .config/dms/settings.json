@@ -457,5 +457,9 @@
   "notificationPopupPosition": 0,
   "interfaceStyle": "expressive",
   "density": "compact",
-  "radiusMode": "scale"
+  "radiusMode": "scale",
+  "spotlightSectionViewModes": {
+    "apps": "list"
+  },
+  "greeterPamExternallyManaged": false
 }
