@@ -12,10 +12,10 @@
   "IS_MAXIMIZED": false,
   "IS_MINIMIZED": false,
   "WINDOW_BOUNDS": {
-    "x": 16,
+    "x": 10,
     "y": 10,
-    "width": 1900,
-    "height": 1060
+    "width": 954,
+    "height": 1034
   },
   "DESKTOP_TTI_UPDATE_BACKOFF_ALGO": 1,
   "DESKTOP_TTI_HTTP_CDT": true

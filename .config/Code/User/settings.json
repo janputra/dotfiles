@@ -76,6 +76,7 @@
     },
     "workbench.editor.empty.hint": "hidden",
     "workbench.colorTheme": "Kanagawa Wave",
-    "telemetry.telemetryLevel": "all",
+    "telemetry.telemetryLevel": "off",
+    "workbench.sideBar.location": "right",
 
 }
