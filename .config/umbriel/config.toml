@@ -215,6 +215,8 @@ numlock_toggle = true
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+C" = {action = "spawn code", repeat = false }
+"Mod+E" = {action = "spawn luciole", repeat = false }
 
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.
@@ -275,6 +277,7 @@ numlock_toggle = true
 # Magnify the output under the pointer, following it.
 "Mod+Ctrl+WheelUp" = "zoom-in"
 "Mod+Ctrl+WheelDown" = "zoom-out"
+"Mod+Tab" = { action = "overview-toggle", repeat = false }
 "Mod+O" = { action = "overview-toggle", repeat = false }
 # Optional live window overview, independent of the workspace overview.
 # "Mod+Shift+O" = { action = "overview-toggle spread", repeat = false }
@@ -321,7 +324,7 @@ numlock_toggle = true
 "Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
 "Mod+Space" = "scratchpad-toggle"
 "Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
-"Mod+Tab" = "scratchpad-focus-next"
+#"Mod+Tab" = "scratchpad-focus-next"
 
 # ==============================================================================
 # Layout
