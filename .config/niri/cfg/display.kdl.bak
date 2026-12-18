@@ -1,0 +1,19 @@
+// ────────────── Output Configuration ──────────────
+// Translated from ~/.config/umbriel/outputs.toml
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Outputs
+
+// Laptop panel
+output "eDP-1" {
+    mode "2560x1600@120.000"
+    // umbriel uses 1.33; niri snaps scales to multiples of 1/120, so 1.33 -> 1.333333.
+    // This gives a logical width of exactly 1920, so HDMI-A-1 at x=1920 sits flush.
+    scale 1.333333
+    position x=0 y=0
+}
+
+// External monitor (scale 1 is the default)
+output "HDMI-A-1" {
+    mode "1920x1080@60.000"
+    scale 1
+    position x=1920 y=0
+}

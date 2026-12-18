@@ -1,0 +1,128 @@
+binds {
+
+    // ────────────── Keybindings ──────────────
+    // Translated from ~/.config/umbriel/config.toml [keybinds].
+    // Previous niri binds are saved in keybinds.kdl.bak.
+    // https://github.com/YaLTeR/niri/wiki/Configuration:-Key-Bindings
+
+    // ─── Applications and session ───
+    Mod+Return          repeat=false hotkey-overlay-title="Open Terminal: Ghostty" { spawn "ghostty"; }
+    // umbriel binds the bare "Mod" key to the launcher; niri cannot bind a lone modifier.
+    // Mod+Space is free here because niri has no scratchpad (see below).
+    Mod+Space           hotkey-overlay-title="App Launcher: noctalia" { spawn-sh "noctalia msg panel-toggle launcher"; }
+    Mod+Q               repeat=false { close-window; }
+    Mod+Escape          { quit; }   // niri shows a confirmation dialog first
+    Mod+Shift+Escape    repeat=false allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+    Mod+C               repeat=false hotkey-overlay-title="Open Editor: Zed" { spawn "zeditor"; }
+    Mod+E               repeat=false hotkey-overlay-title="File Manager: Luciole" { spawn "luciole"; }
+    Mod+B               repeat=false hotkey-overlay-title="Open Browser: Firefox" { spawn "firefox"; }
+
+    // ─── Media, volume and brightness (through noctalia so its OSD shows) ───
+    XF86AudioRaiseVolume    allow-when-locked=true { spawn-sh "noctalia msg volume-up"; }
+    XF86AudioLowerVolume    allow-when-locked=true { spawn-sh "noctalia msg volume-down"; }
+    XF86AudioMute           allow-when-locked=true repeat=false { spawn-sh "noctalia msg volume-mute"; }
+    XF86AudioPlay           allow-when-locked=true repeat=false { spawn-sh "noctalia msg media toggle"; }
+    XF86AudioNext           allow-when-locked=true { spawn-sh "noctalia msg media next"; }
+    XF86AudioPrev           allow-when-locked=true { spawn-sh "noctalia msg media previous"; }
+    XF86MonBrightnessUp     allow-when-locked=true { spawn-sh "noctalia msg brightness-up"; }
+    XF86MonBrightnessDown   allow-when-locked=true { spawn-sh "noctalia msg brightness-down"; }
+
+    // ─── Focus and movement ───
+    Mod+Left            { focus-column-left; }
+    Mod+Down            { focus-window-down; }
+    Mod+Up              { focus-window-up; }
+    Mod+Right           { focus-column-right; }
+    Mod+H               { focus-column-left; }
+    Mod+J               { focus-window-down; }
+    Mod+K               { focus-window-up; }
+    Mod+L               { focus-column-right; }
+    Mod+F1              { focus-column-right-or-first; }   // closest to window-focus-next
+
+    Mod+Shift+Left      { move-column-left; }
+    Mod+Shift+Down      { move-window-down; }
+    Mod+Shift+Up        { move-window-up; }
+    Mod+Shift+Right     { move-column-right; }
+
+    Mod+Ctrl+Left       { focus-monitor-left; }
+    Mod+Ctrl+Right      { focus-monitor-right; }
+    Mod+Shift+Ctrl+Left  { move-window-to-monitor-left; }
+    Mod+Shift+Ctrl+Right { move-window-to-monitor-right; }
+
+    // ─── Window state and layout ───
+    Mod+T               repeat=false { toggle-window-floating; }
+    Mod+Shift+T         repeat=false { switch-focus-between-floating-and-tiling; }
+    // Mod+P (window-toggle-pinned): niri has no pinned/sticky windows.
+    Mod+M               repeat=false { maximize-window-to-edges; }
+    Mod+F               repeat=false { maximize-column; }
+    Mod+Ctrl+F          repeat=false { fullscreen-window; }
+    Mod+Alt+F           repeat=false { toggle-windowed-fullscreen; }
+    Mod+R               { switch-preset-column-width; }
+    Mod+Shift+R         { switch-preset-column-width-back; }
+    Mod+Minus           { set-column-width "-2%"; }
+    Mod+Equal           { set-column-width "+2%"; }
+    Mod+Ctrl+Minus      { set-window-height "-2%"; }
+    Mod+Ctrl+Equal      { set-window-height "+2%"; }
+    Mod+Comma           { consume-or-expel-window-left; }
+    Mod+Period          { consume-or-expel-window-right; }
+    // niri can only consume from the right; it has no "consume from left".
+    // Mod+Ctrl+Comma is bound to expel as the nearest useful counterpart.
+    Mod+Ctrl+Comma      { expel-window-from-column; }
+    Mod+Ctrl+Period     { consume-window-into-column; }
+    Mod+W               repeat=false { toggle-column-tabbed-display; }
+    // In niri, tabs are the windows of a column, so next/previous tab = window down/up.
+    Mod+Alt+Right       { focus-window-down; }
+    Mod+Alt+Left        { focus-window-up; }
+    Mod+WheelScrollUp   { focus-column-left; }
+    Mod+WheelScrollDown { focus-column-right; }
+    // Mod+Ctrl+Wheel (zoom-in / zoom-out): niri has no screen magnifier.
+    Mod+Tab             repeat=false { toggle-overview; }
+    Mod+O               repeat=false { toggle-overview; }
+
+    // ─── Workspaces ───
+    Mod+1 { focus-workspace 1; }
+    Mod+2 { focus-workspace 2; }
+    Mod+3 { focus-workspace 3; }
+    Mod+4 { focus-workspace 4; }
+    Mod+5 { focus-workspace 5; }
+    Mod+6 { focus-workspace 6; }
+    Mod+7 { focus-workspace 7; }
+    Mod+8 { focus-workspace 8; }
+    Mod+9 { focus-workspace 9; }
+    Mod+Shift+1 { move-window-to-workspace 1; }
+    Mod+Shift+2 { move-window-to-workspace 2; }
+    Mod+Shift+3 { move-window-to-workspace 3; }
+    Mod+Shift+4 { move-window-to-workspace 4; }
+    Mod+Shift+5 { move-window-to-workspace 5; }
+    Mod+Shift+6 { move-window-to-workspace 6; }
+    Mod+Shift+7 { move-window-to-workspace 7; }
+    Mod+Shift+8 { move-window-to-workspace 8; }
+    Mod+Shift+9 { move-window-to-workspace 9; }
+    Mod+Page_Down       { focus-workspace-down; }
+    Mod+Page_Up         { focus-workspace-up; }
+    Mod+Shift+Page_Down { move-window-to-workspace-down; }
+    Mod+Shift+Page_Up   { move-window-to-workspace-up; }
+
+    // ─── Scratchpad ───
+    // umbriel: Mod+Shift+Space / Mod+Space / Mod+Ctrl+Space. niri has no scratchpad.
+
+    // ────────────── niri-only extras ──────────────
+    // Not in the umbriel config; kept from the old niri binds because they
+    // don't clash with anything above. Delete what you don't want.
+    Mod+Shift+Slash     { show-hotkey-overlay; }
+    Mod+S               hotkey-overlay-title="Control Center: noctalia" { spawn-sh "noctalia msg panel-toggle control-center"; }
+    Mod+Shift+S         hotkey-overlay-title="Settings: noctalia" { spawn-sh "noctalia msg settings-toggle"; }
+    Mod+Shift+Return    hotkey-overlay-title="Wallpaper Selector: noctalia" { spawn-sh "noctalia msg panel-toggle wallpaper"; }
+    Mod+Alt+L           hotkey-overlay-title="Lock Screen: noctalia" { spawn-sh "noctalia msg session lock"; }
+    Mod+Shift+Q         hotkey-overlay-title="Session Menu: noctalia" { spawn-sh "noctalia msg panel-toggle session"; }
+    XF86AudioMicMute    allow-when-locked=true { spawn-sh "noctalia msg mic-mute"; }
+    XF86AudioPause      allow-when-locked=true { spawn-sh "noctalia msg media toggle"; }
+    Mod+Home            { focus-column-first; }
+    Mod+End             { focus-column-last; }
+    Mod+Ctrl+Home       { move-column-to-first; }
+    Mod+Ctrl+End        { move-column-to-last; }
+    Mod+Ctrl+C          { center-visible-columns; }
+    Mod+Shift+P         { power-off-monitors; }
+    Ctrl+Shift+1        { screenshot; }
+    Ctrl+Shift+2        { screenshot-screen; }
+    Ctrl+Shift+3        { screenshot-window; }
+}
