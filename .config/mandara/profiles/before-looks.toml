@@ -1,0 +1,416 @@
+name = "Before looks"
+description = "Your setup before the first look"
+scope = "look"
+saved = "2026-12-29 14:53"
+paths = [
+    "theme",
+    "bar",
+    "side_bars.enabled",
+    "side_bars.chips",
+    "side_bars.icon_shape",
+    "side_bars.width",
+    "side_bars.chip_size",
+    "side_bars.chip_spacing",
+    "side_bars.chip_fill",
+    "side_bars.left.enabled",
+    "side_bars.left.top",
+    "side_bars.left.middle",
+    "side_bars.left.bottom",
+    "side_bars.right.enabled",
+    "side_bars.right.top",
+    "side_bars.right.middle",
+    "side_bars.right.bottom",
+    "typography",
+    "style",
+    "desktop",
+    "visualizers",
+    "looks",
+    "dock.media_chip",
+    "wallpaper.desktop_clock",
+    "wallpaper.clock_style",
+    "wallpaper.clock_x",
+    "wallpaper.clock_y",
+    "wallpaper.clock_scale",
+    "wallpaper.show_date",
+    "wallpaper.show_weather",
+    "wallpaper.audio_ring",
+    "plugins.enabled",
+    "plugins.disabled",
+]
+
+[config.bar]
+accent_line = true
+blur = false
+capsule_fill = "soft"
+capsule_outline = false
+capsule_strength = 1.0
+capsules = false
+center = [
+    "clock",
+    "media",
+]
+center_align = "screen"
+chip_padding = 9.0
+chip_spacing = 2.0
+click_through = false
+compact_height = 24.0
+corner_radius = 15.0
+edge_gap = 6.0
+enabled = true
+flare_radius = 18.0
+floating_frame = false
+font_weight = 0
+frame_thickness = 6.0
+height = 30.0
+hover_highlight = true
+icon_fill = "match"
+icon_scale = 1.0
+icon_shape = "match"
+item_capsules = false
+item_inset = 3.0
+item_shape = "capsule"
+layout = "minimal-edge"
+left = [
+    "launcher",
+    "workspaces",
+    "active-window",
+]
+name = "Main bar"
+notch_width = 0.8199999928474426
+opacity = 1.0
+over_fullscreen = false
+panel_radius = 26.0
+position = "top"
+right = [
+    "weather",
+    "resources",
+    "clipboard",
+    "screenshot",
+    "tray",
+    "network",
+    "bluetooth",
+    "audio",
+    "notifications",
+    "session",
+]
+right_click = "main-menu"
+right_click_gaps = false
+rim_intensity = 1.0
+rim_width = 1.0
+screen_frame = false
+scroll = "none"
+separator = "none"
+shadow = true
+shadow_strength = 0.5
+show_seconds = false
+side_gap = 8.0
+text_scale = 1.0
+tint = 0.0
+vertical_width = 40.0
+window_gap = 0.0
+
+[config.bar.auto_hide]
+delay_ms = 600
+mode = "never"
+reveal_on_workspace_switch = true
+
+[config.bar.displays]
+outputs = []
+show_on = "all"
+
+[config.bar.middle_click]
+action = "none"
+command = ""
+
+[config.desktop.menu]
+animation = "follow"
+gesture = "both"
+item_size = 44.0
+labels = "hub"
+opacity = 0.9599999785423279
+radius = 100.0
+speed = 1.0
+style = "ring"
+submenu = "hover"
+
+[[config.desktop.menu.items]]
+enabled = true
+id = "edit-desktop"
+
+[[config.desktop.menu.items]]
+enabled = true
+id = "add-widget"
+
+[[config.desktop.menu.items]]
+enabled = true
+id = "toggle-widgets"
+
+[[config.desktop.menu.items]]
+enabled = true
+id = "change-wallpaper"
+
+[[config.desktop.menu.items]]
+enabled = true
+id = "next-wallpaper"
+
+[[config.desktop.menu.items]]
+enabled = true
+id = "themes"
+
+[[config.desktop.menu.items]]
+enabled = true
+id = "displays"
+
+[[config.desktop.menu.items]]
+enabled = true
+id = "terminal"
+
+[[config.desktop.menu.items]]
+enabled = true
+id = "screenshot"
+
+[[config.desktop.menu.items]]
+enabled = true
+id = "studio"
+
+[config.desktop.widgets]
+animate_while_covered = false
+hidden = false
+migrated = true
+version = 2
+
+[[config.desktop.widgets.items]]
+audio_ring = true
+date = true
+dial_numbers = true
+enabled = true
+face = "stacked"
+id = "depth-clock"
+kind = "clock"
+phrases = []
+ring_progress = "hour"
+seconds = false
+subtitle = ""
+weather = true
+
+[config.desktop.widgets.items.analog]
+date_style = "under"
+dial = "circle"
+dial_fill = false
+dial_turn = 0.0
+hand_width = 5.0
+hour_hand = "classic"
+marks = "ticks"
+seconds_style = "hand"
+
+[config.desktop.widgets.items.face_options]
+box_shape = "rect"
+divider = false
+labels = true
+line_gap = -0.18000000715255737
+moon = true
+numerals = 0.2199999988079071
+shape = "cookie"
+slant = 12.0
+spin = false
+square_dots = false
+unlit = 0.11999999731779099
+week_strip = true
+
+[[config.desktop.widgets.items.lines]]
+accent = false
+caps = true
+opacity = 0.800000011920929
+size = 30.0
+text = "{weekday}"
+weight = 300
+
+[[config.desktop.widgets.items.lines]]
+accent = true
+caps = false
+opacity = 1.0
+size = 22.0
+text = "{day} {month}"
+weight = 500
+
+[[config.desktop.widgets.items.lines]]
+accent = false
+caps = false
+opacity = 1.0
+size = 120.0
+text = "{time}"
+weight = 200
+
+[config.desktop.widgets.items.locale]
+language = ""
+numerals = "auto"
+
+[config.desktop.widgets.items.look]
+accent = "accent"
+align = "auto"
+chrome = "none"
+chrome_color = ""
+chrome_tone = "accent"
+custom_accent = ""
+custom_color = ""
+effect = "none"
+effect_strength = 1.0
+font = "widgets"
+font_family = ""
+header = ""
+header_rule = true
+header_size = 15.0
+outline_color = ""
+outline_tone = "auto"
+outline_width = 0.0
+plate = "none"
+plate_chamfer = 14.0
+plate_depth = 0.07999999821186066
+plate_lobes = 12
+plate_opacity = 0.550000011920929
+plate_padding = 24.0
+plate_radius = 24.0
+plate_shape = "rect"
+plate_skew = -12.0
+shadow = "none"
+shadow_blur = 14.0
+shadow_color = ""
+shadow_opacity = 0.3499999940395355
+shadow_tone = "auto"
+shadow_x = 4.0
+shadow_y = 6.0
+tape_angle = 35.0
+tone = "auto"
+
+[config.desktop.widgets.items.place]
+anchor = "center"
+depth = "behind"
+displays = []
+flip_x = false
+flip_y = false
+opacity = 1.0
+rotation = 0.0
+scale = 1.0
+x = 0.0
+y = -0.18000000715255737
+
+[config.dock]
+media_chip = false
+
+[config.looks]
+active = ""
+fonts_version = 1
+keep_components = false
+wallpaper_colors = false
+
+[config.plugins]
+disabled = []
+enabled = ["dock"]
+
+[config.side_bars]
+chip_fill = 1.0
+chip_size = 34.0
+chip_spacing = 4.0
+chips = "icons"
+enabled = false
+icon_shape = "match"
+width = 40.0
+
+[config.side_bars.left]
+bottom = [
+    "wallpaper",
+    "screenshot",
+]
+enabled = true
+middle = []
+top = ["workspaces"]
+
+[config.side_bars.right]
+bottom = ["notifications"]
+enabled = true
+middle = ["power"]
+top = ["clock"]
+
+[config.style]
+backdrop_dim = 0.0
+borders = true
+button_design = "classic"
+card_style = "tonal"
+chip_design = "classic"
+input_design = "classic"
+progress_design = "classic"
+radius_scale = 1.0
+shadows = true
+slider_design = "classic"
+slider_handle = "line"
+slider_visualizer = "both"
+slider_visualizer_rate = "60fps"
+slider_visualizer_sensitivity = 1.0
+slider_visualizer_smoothing = 0.0
+slider_visualizer_style = "bars"
+surface_corners = "rounded"
+toggle_design = "classic"
+
+[config.style.ink]
+bubbles = false
+outline = 0.0
+shadow = 0.0
+texture = "none"
+
+[config.theme]
+auto = "manual"
+dark_at = "19:00"
+desktop_colors = true
+light_at = "07:00"
+mode = "dark"
+sync_system = true
+transition_ms = 450
+
+[config.theme.adjustments]
+chroma_scale = 1.0
+flat_colors = false
+high_contrast = false
+hue_shift = 0.0
+lightness_shift = 0.0
+rim_intensity = 1.0
+
+[config.theme.source]
+kind = "preset"
+preset = "mandara-corniche"
+
+[config.typography]
+arabic_font = "Adwaita Sans"
+bar_font = ""
+display_font = "Adwaita Mono"
+fallback_fonts = []
+lock_clock_font = ""
+lock_font = ""
+mono_font = "Maple Mono NF"
+panels_font = ""
+scale = 1.0
+studio_font = ""
+ui_font = "Adwaita Sans"
+weight = 400
+widgets_font = ""
+
+[config.typography.sync]
+browsers = true
+enabled = false
+fontconfig = true
+gtk = true
+kde = true
+qt = true
+
+[config.visualizers]
+fps = 30
+silence_s = 5
+
+[config.wallpaper]
+audio_ring = true
+clock_scale = 1.0
+clock_style = "stacked"
+clock_x = 0.5
+clock_y = 0.3199999928474426
+desktop_clock = true
+show_date = true
+show_weather = true

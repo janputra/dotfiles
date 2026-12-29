@@ -6,3 +6,6 @@ include "./cfg/display.kdl"
 include "./cfg/layout.kdl"
 include "./cfg/rules.kdl"
 include "./cfg/misc.kdl"
+
+// Active desktop shell; keep last so it can override the files above.
+include "./cfg/shell.kdl"

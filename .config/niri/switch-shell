@@ -1,0 +1,53 @@
+#!/bin/sh
+# Switch the desktop shell and the niri config that goes with it.
+#   switch-shell             toggle between mandara and noctalia
+#   switch-shell mandara     switch to (or start) mandara
+#   switch-shell noctalia    switch to (or start) noctalia
+#   switch-shell status      print the active one
+# The choice is kept, so it is also what starts at the next login.
+set -eu
+
+cfg=${XDG_CONFIG_HOME:-$HOME/.config}/niri
+active=$cfg/cfg/shell.kdl
+current=$(sed -n 's|^include "./shells/\(.*\)\.kdl"$|\1|p' "$active" 2>/dev/null || true)
+
+case ${1:-toggle} in
+    status) echo "${current:-none}"; exit ;;
+    toggle) if [ "$current" = mandara ]; then new=noctalia; else new=mandara; fi ;;
+    mandara|noctalia) new=$1 ;;
+    *) echo "usage: switch-shell [mandara|noctalia|toggle|status]" >&2; exit 2 ;;
+esac
+
+command -v "$new" >/dev/null || { echo "$new is not installed" >&2; exit 1; }
+
+running() { pgrep -u "$(id -u)" -x "$1" >/dev/null; }
+
+# Stop the other shell first and wait, so they never fight over the
+# notification service, tray and wallpaper.
+if [ "$new" = mandara ]; then
+    old=noctalia
+    pkill -u "$(id -u)" -x noctalia || true
+    alive() { running noctalia; }
+else
+    old=mandara
+    alive() { mandara msg shell state >/dev/null 2>&1; }
+    if alive; then mandara msg quit >/dev/null || true; fi
+fi
+i=0
+while alive; do
+    i=$((i + 1))
+    [ "$i" -le 50 ] || { echo "$old did not quit; nothing changed" >&2; exit 1; }
+    sleep 0.1
+done
+
+printf '%s\n' \
+    '// Active shell. Written by ~/.config/niri/switch-shell.' \
+    "include \"./shells/$new.kdl\"" > "$active.tmp"
+mv "$active.tmp" "$active"
+niri msg action load-config-file
+
+if [ "$new" = mandara ]; then
+    mandara msg shell state >/dev/null 2>&1 || niri msg action spawn -- mandara
+else
+    running noctalia || niri msg action spawn -- noctalia
+fi

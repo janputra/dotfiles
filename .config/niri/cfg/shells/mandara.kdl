@@ -1,0 +1,38 @@
+// ────────────── Mandara ──────────────
+// Everything niri needs only while Mandara is the active shell.
+// Loaded through cfg/shell.kdl; switch with ~/.config/niri/switch-shell.
+
+spawn-at-startup "mandara"
+
+// Mandara's own generated rules and binds (wallpaper backdrop, Studio window,
+// Alt+Tab, Print, clipboard...). Edit those in Mandara Studio, not here.
+include optional=true "/home/jan/.config/mandara/generated/niri.kdl"
+
+// Same keys as in noctalia.kdl. These come after the include, so they win.
+binds {
+    Mod+Space           hotkey-overlay-title="App Launcher: mandara" { spawn-sh "mandara msg launcher toggle"; }
+    Mod+S               hotkey-overlay-title="Sidebar: mandara" { spawn-sh "mandara msg sidebar toggle"; }
+    Mod+Shift+S         hotkey-overlay-title="Settings: mandara" { spawn-sh "mandara studio"; }
+    Mod+Shift+Return    hotkey-overlay-title="Wallpaper Selector: mandara" { spawn-sh "mandara msg wallpaper picker toggle"; }
+    Mod+Alt+L           hotkey-overlay-title="Lock Screen: mandara" { spawn-sh "mandara msg lock"; }
+    Mod+Shift+Q         hotkey-overlay-title="Session Menu: mandara" { spawn-sh "mandara msg session menu toggle"; }
+
+    // Media, volume and brightness go through the shell so its OSD shows.
+    XF86AudioRaiseVolume    allow-when-locked=true { spawn-sh "mandara msg audio volume up"; }
+    XF86AudioLowerVolume    allow-when-locked=true { spawn-sh "mandara msg audio volume down"; }
+    XF86AudioMute           allow-when-locked=true repeat=false { spawn-sh "mandara msg audio mute"; }
+    XF86AudioMicMute        allow-when-locked=true { spawn-sh "mandara msg audio mic mute"; }
+    XF86AudioPlay           allow-when-locked=true repeat=false { spawn-sh "mandara msg media play-pause"; }
+    XF86AudioPause          allow-when-locked=true { spawn-sh "mandara msg media play-pause"; }
+    XF86AudioNext           allow-when-locked=true { spawn-sh "mandara msg media next"; }
+    XF86AudioPrev           allow-when-locked=true { spawn-sh "mandara msg media previous"; }
+    XF86MonBrightnessUp     allow-when-locked=true { spawn-sh "mandara msg brightness up"; }
+    XF86MonBrightnessDown   allow-when-locked=true { spawn-sh "mandara msg brightness down"; }
+}
+
+layer-rule {
+    match namespace="^mandara-(bar|launcher|switcher|dock|osd|notifications|session|floating)$"
+    background-effect {
+        xray false
+    }
+}

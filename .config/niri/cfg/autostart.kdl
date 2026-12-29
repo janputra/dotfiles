@@ -1,4 +1,3 @@
 // ────────────── Startup Applications ──────────────
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Miscellaneous#spawn-sh-at-startup
-
-    spawn-at-startup "noctalia"
+// The desktop shell is started from cfg/shells/<shell>.kdl; put other apps here.

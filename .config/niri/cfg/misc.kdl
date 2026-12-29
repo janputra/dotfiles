@@ -23,7 +23,7 @@
     }
 
     debug {
-        // Allows notification actions and window activation from Noctalia.
+        // Allows notification actions and window activation from the shell (needed by Noctalia).
         honor-xdg-activation-with-invalid-serial
     }
 
