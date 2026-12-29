@@ -84,6 +84,7 @@ right = [
     "bluetooth",
     "audio",
     "notifications",
+    "power",
     "session",
 ]
 click_through = false
@@ -121,6 +122,7 @@ item_shape = "capsule"
 icon_shape = "match"
 icon_fill = "match"
 item_inset = 3.0
+yours = ["power"]
 
 [bars.main.displays]
 show_on = "all"
@@ -654,7 +656,11 @@ directory_url = "https://api.github.com/repos/noctalia-dev/noctalia/contents/ass
 
 [plugins]
 defaults_version = 1
-enabled = ["dock"]
+enabled = [
+    "dock",
+    "keyboard-layout",
+    "power",
+]
 disabled = []
 
 [plugins.settings]
@@ -765,12 +771,18 @@ menu_calligraphy = false
 menu_tile_surface = "flat"
 menu_tile_shadow = 0.0
 remember_floating = true
-floating = []
 
 [panels.spring]
 custom = false
 stiffness = 300.0
 damping = 23.0
+
+[[panels.floating]]
+plugin = "resources"
+output = "eDP-1"
+x = 1248.0
+y = 54.0
+open = false
 
 [edges]
 launcher_bottom = true
@@ -1244,12 +1256,12 @@ hide_past = true
 agenda_days = 7
 
 [location]
-shared = false
-mode = "manual"
-latitude = 31.284
-longitude = 30.017
-name = "El-Mandara"
-timezone = "Africa/Cairo"
+shared = true
+mode = "ip"
+latitude = 0.91
+longitude = 108.98
+name = "Singkawang"
+timezone = "Asia/Pontianak"
 
 [weather]
 enabled = true
