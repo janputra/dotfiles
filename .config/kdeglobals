@@ -188,3 +188,6 @@ activeForeground=220,215,186
 inactiveBackground=22,22,29
 inactiveBlend=200,192,147
 inactiveForeground=200,192,147
+
+[Icons]
+Theme=Colloid

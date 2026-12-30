@@ -660,6 +660,7 @@ enabled = [
     "dock",
     "keyboard-layout",
     "power",
+    "icon-themes",
 ]
 disabled = []
 
